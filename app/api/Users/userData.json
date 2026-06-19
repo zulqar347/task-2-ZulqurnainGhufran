@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "beenish",
+    "email": "beenzy@gamil.com",
+    "role": "Ai Engineer",
+    "isActive": true
+  },
+  {
+    "id": 2,
+    "name": "Zulqurnain",
+    "email": "zulqurnainghufran407@gmail.com",
+    "role": "Ai Engineer",
+    "isActive": true
+  },
+  {
+    "id": 3,
+    "name": "Bino",
+    "email": "bino@gmail.com",
+    "role": "Ai Engineer",
+    "isActive": true
+  }
+]
